@@ -1,0 +1,38 @@
+.container {
+  width: 100%;
+  max-width: 1250px;
+  padding-left: 25px;
+  padding-right: 25px;
+  margin: 0 auto;
+}
+
+.box {
+  width: 400px;
+  text-align: center;
+}
+
+button {
+  border: none;
+  padding: 8px 12px;
+  background-color: blueviolet;
+  border-radius: 8px;
+  margin-right: 12px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  color: aliceblue; 
+}
+
+button:active {
+  opacity: 0.6;
+  transform: translateY(2px);
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.active {
+  background-color: orangered;
+}
